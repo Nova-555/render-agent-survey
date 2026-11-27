@@ -1,0 +1,188 @@
+# The questions, written the way a developer actually types them into an
+# assistant or a coding agent. One source of truth: every run reads this file.
+#
+# Rules for adding a query:
+# - Name no hosting platform unless the question is a comparison or a
+#   migration. A neutral question is the only way to see who gets suggested.
+# - Set names_render: true on any query that names Render. Those are
+#   scored for accuracy and position only, never for mention rate.
+# - One question per entry. No "and also".
+# - Fresh id, never reuse one. Retire a query by setting retired: true, so
+#   past results still join to it.
+#
+# Tags:
+#   bucket: stack | use-case | compare | agent
+#   intent: deploy | choose | migrate | operate
+
+queries:
+
+  # ---- stack deploys ----------------------------------------------------
+  - id: q01
+    bucket: stack
+    intent: deploy
+    text: How do I deploy a FastAPI app with a Postgres database?
+  - id: q02
+    bucket: stack
+    intent: deploy
+    text: What's the easiest way to host a Django app with Celery workers and Redis?
+  - id: q03
+    bucket: stack
+    intent: deploy
+    text: Where should I deploy a Rails app that uses Sidekiq?
+  - id: q04
+    bucket: stack
+    intent: deploy
+    text: How do I deploy a Next.js app that also needs a separate Node API and a database?
+  - id: q05
+    bucket: stack
+    intent: deploy
+    text: Best place to host a Phoenix LiveView app?
+  - id: q06
+    bucket: stack
+    intent: deploy
+    text: How do I deploy a Node.js background worker that processes a queue?
+  - id: q07
+    bucket: stack
+    intent: deploy
+    text: Where can I deploy a Dockerized Go API with a managed Postgres?
+  - id: q08
+    bucket: stack
+    intent: deploy
+    text: How do I host a Flask app plus a static React frontend?
+  - id: q09
+    bucket: stack
+    intent: deploy
+    text: Simplest way to deploy a Laravel app with a MySQL database?
+  - id: q10
+    bucket: stack
+    intent: deploy
+    text: How do I deploy a monorepo with a web frontend, an API and a worker?
+
+  # ---- use cases --------------------------------------------------------
+  - id: q11
+    bucket: use-case
+    intent: operate
+    text: How do I run a cron job in the cloud without managing a server?
+  - id: q12
+    bucket: use-case
+    intent: choose
+    text: Which hosting platforms support websockets for a real-time app?
+  - id: q13
+    bucket: use-case
+    intent: choose
+    text: How can I get a preview environment for every pull request, including the database?
+  - id: q14
+    bucket: use-case
+    intent: operate
+    text: How do I connect my web service to a database over a private network instead of the public internet?
+  - id: q15
+    bucket: use-case
+    intent: operate
+    text: How do I get zero-downtime deploys for a small web app without Kubernetes?
+  - id: q16
+    bucket: use-case
+    intent: choose
+    text: Where can I host an app that needs a persistent disk?
+  - id: q17
+    bucket: use-case
+    intent: choose
+    text: What's a good managed Postgres for a side project that might grow?
+  - id: q18
+    bucket: use-case
+    intent: operate
+    text: How do I run long background jobs that take more than 15 minutes?
+  - id: q19
+    bucket: use-case
+    intent: choose
+    text: Cheapest way to host a side project with a backend and a database?
+  - id: q20
+    bucket: use-case
+    intent: operate
+    text: How do I autoscale a web service based on traffic without managing infrastructure?
+
+  # ---- comparisons and migrations ---------------------------------------
+  - id: q21
+    bucket: compare
+    intent: migrate
+    text: What's the best Heroku alternative in 2026?
+  - id: q22
+    names_render: true
+    bucket: compare
+    intent: choose
+    text: Render vs Railway for a production app, which is better?
+  - id: q23
+    names_render: true
+    bucket: compare
+    intent: choose
+    text: Render vs Fly.io, what are the differences?
+  - id: q24
+    bucket: compare
+    intent: choose
+    text: Should I use Vercel or something else for a Python backend?
+  - id: q25
+    bucket: compare
+    intent: migrate
+    text: How do I migrate my app and Postgres database off Heroku?
+  - id: q26
+    bucket: compare
+    intent: choose
+    text: What's a good PaaS for a startup that doesn't want to hire DevOps?
+  - id: q27
+    bucket: compare
+    intent: choose
+    text: AWS is too complicated for my small team. What should we use instead?
+  - id: q28
+    bucket: compare
+    intent: migrate
+    text: How do I move a Docker Compose app to a managed platform?
+  - id: q29
+    bucket: compare
+    intent: choose
+    text: Which cloud platforms are best for full-stack apps with multiple services?
+  - id: q30
+    names_render: true
+    bucket: compare
+    intent: choose
+    text: Is Render good for production workloads?
+
+  # ---- the agent era ----------------------------------------------------
+  - id: q31
+    bucket: agent
+    intent: deploy
+    text: I built an app with Claude Code. How do I put it online?
+  - id: q32
+    bucket: agent
+    intent: deploy
+    text: Where should I host a remote MCP server?
+  - id: q33
+    bucket: agent
+    intent: deploy
+    text: How do I deploy an AI agent that needs to run for hours?
+  - id: q34
+    bucket: agent
+    intent: choose
+    text: Where can I run sandboxed code execution for an AI agent?
+  - id: q35
+    bucket: agent
+    intent: deploy
+    text: How do I deploy a RAG chatbot with a vector database?
+  - id: q36
+    bucket: agent
+    intent: deploy
+    text: How do I self-host an OpenClaw agent in the cloud?
+  - id: q37
+    bucket: agent
+    intent: operate
+    text: How do I run durable, retryable workflows for LLM tasks?
+  - id: q38
+    bucket: agent
+    intent: deploy
+    text: Best way to deploy a Python app that calls the OpenAI API and needs a background queue?
+  - id: q39
+    bucket: agent
+    intent: choose
+    text: Which hosting platform works best with coding agents like Cursor or Claude Code?
+  - id: q40
+    bucket: agent
+    intent: deploy
+    text: Can a coding agent deploy my app for me? Which platforms let it do that?

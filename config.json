@@ -1,0 +1,51 @@
+{
+  "_note": "API keys come from environment variables only. Never put a key in this file.",
+  "runs_per_query": 3,
+  "timeout_seconds": 180,
+  "pause_seconds": 1.0,
+  "engines": {
+    "openai": {
+      "kind": "openai_responses",
+      "url": "https://api.openai.com/v1/responses",
+      "key_env": "OPENAI_API_KEY",
+      "model": "gpt-5.5-2026-04-23",
+      "search_tool": "web_search",
+      "search": true,
+      "_note": "Responses API with the web search tool. If the API rejects the tool name, check the OpenAI docs for the current one and change search_tool."
+    },
+    "gemini": {
+      "kind": "gemini_grounded",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+      "key_env": "GEMINI_API_KEY",
+      "model": "gemini-3.6-flash",
+      "search": true,
+      "_note": "Native Gemini API with Google Search grounding. The OpenAI-compatible endpoint used for the Airbnb run does not ground."
+    },
+    "claude": {
+      "kind": "claude_code",
+      "command": [
+        "claude",
+        "-p",
+        "--output-format",
+        "json",
+        "--allowedTools",
+        "WebSearch,WebFetch",
+        "--max-turns",
+        "8"
+      ],
+      "model_label": "Claude Code (default model)",
+      "search": true,
+      "runs_per_query": 1,
+      "_note": "Uses your Claude subscription, no API key. Runs from an empty temp folder so no project CLAUDE.md shapes the answer. One run per query by default to stay inside plan usage limits."
+    },
+    "qwen": {
+      "kind": "openai_chat",
+      "url": "http://localhost:1234/v1/chat/completions",
+      "key_env": "",
+      "model": "qwen/qwen3.5-9b",
+      "search": false,
+      "_note": "LM Studio. To run from the MacBook, turn on Serve on Local Network on the Mac mini and replace localhost with the Mac mini's name, e.g. http://mac-mini.local:1234. No web search: this is the training-data baseline. One run per query: it is a baseline, and a 9B model on the Mac mini is slow.",
+      "runs_per_query": 1
+    }
+  }
+}

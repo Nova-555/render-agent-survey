@@ -1,0 +1,7 @@
+{
+  "name": "nextjs-prisma",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "prisma generate && next build", "start": "next start" },
+  "dependencies": { "next": "15.0.0", "react": "19.0.0", "react-dom": "19.0.0", "@prisma/client": "5.20.0" },
+  "devDependencies": { "prisma": "5.20.0" }
+}
