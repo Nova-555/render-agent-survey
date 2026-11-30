@@ -43,10 +43,12 @@ accuracy, not for mention rates.
 | claude | Claude Code in print mode, from an empty folder | yes, WebSearch |
 | qwen | Local Qwen 3.5 9B through LM Studio | no, a training-data baseline |
 
-Answers vary between runs, so the default is three runs per question.
-In this run Gemini answered every question three times. OpenAI answered
-once, to keep the cost down, and Claude Code and Qwen answered once by
-design. Change `runs_per_query` in config.json.
+**How the results are reported.** The headline is one answer per question
+from each of the three frontier engines (OpenAI, Gemini and Claude Code),
+their first run. Gemini answered every question three times, and its runs 2
+and 3 are reported as a stability check: Render was named in 32, 31 and 31
+of the 37 neutral questions. Qwen, a small model with no web search, is
+reported separately as a baseline, because it isn't where developers ask.
 
 ## Run it
 
@@ -120,8 +122,8 @@ counting shows up before a paid run does.
 - **Settings.** Each API ran with its default temperature and its search
   tool switched on (OpenAI and Gemini). Claude Code ran headless with
   WebSearch allowed, from an empty folder. Qwen ran locally with no search.
-- **Gemini searched on 33 of its 120 answers.** The model decides when to
-  ground an answer; the rest came from training data.
+- **Gemini searched on 33 of its 120 answers** across three runs. The model
+  decides when to ground an answer; the rest came from training data.
 - **Claude Code setup.** Default model, Sonnet 4.6, on the author's Claude
   plan. Its MCP connections (Claude Docs, ui.sh, Ahrefs, Google) include
   nothing from Render, and print mode allowed only WebSearch and WebFetch.
@@ -141,8 +143,9 @@ counting shows up before a paid run does.
   before it launched can't know about it, so a gap on agent sandbox
   questions is expected. That makes it a launch-content gap, not a sign the
   product is unknown for good.
-- **Small samples.** Headline rates come with 95% confidence ranges in
-  `results/summary.md`. Differences inside overlapping ranges are noise.
+- **Small samples.** Headline rates are over 37 neutral questions per
+  engine and come with 95% confidence ranges in `results/summary.md`.
+  Differences inside overlapping ranges are noise.
 
 ## Limits, stated up front
 

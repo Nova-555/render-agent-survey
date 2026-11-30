@@ -7,7 +7,7 @@ All answers were collected on 27 November 2026. Fact checks were done on
 |---|---|
 | `raw.jsonl` | Every answer, one per line: question, engine, model, run, full text, citations. The source for everything else. |
 | `answers.csv` | One row per answer: platforms named in order, whether Render was named and where, what was cited. Made by extract.py. |
-| `summary.md` | The headline numbers, the gap map and the per-question table. Made by score.py. |
+| `summary.md` | The headline (first run of OpenAI, Gemini and Claude Code), Gemini's repeat runs as a stability check, Qwen as a baseline, the gap map and the per-question table. Made by score.py. |
 | `claims-facts.csv` | Every sentence that makes a checkable claim about Render, with a verdict, a source and a note saying which check pass set it. |
 | `claims-flagged.md` | The claims from claims-facts.csv marked wrong, outdated or unclear, in readable form. |
 | `claims-review.csv` | Every sentence that mentions Render at all, unreviewed. Kept for completeness; the review sample is claims-facts.csv. |
