@@ -1,0 +1,241 @@
+query_id,engine,model,run,search,asked_at,platforms_named,first_named,platforms_in_question,render_named,render_position,n_platforms,cited_domains,n_citations,render_cited,cited_platforms
+q01,claude,Claude Code (default model),1,True,2026-11-27T18:42:41+00:00,DigitalOcean|Hetzner|Railway|Render|Fly.io|AWS|Google Cloud|Azure,DigitalOcean,,True,4,8,,0,False,
+q01,gemini,gemini-3.6-flash,1,True,2026-11-27T21:05:39+00:00,Render|Railway|Fly.io|DigitalOcean|Hetzner|AWS|Heroku|Neon|Supabase,Render,,True,1,9,,0,False,
+q01,gemini,gemini-3.6-flash,2,True,2026-11-27T22:07:38+00:00,Render|Railway|Fly.io|DigitalOcean|Hetzner|AWS,Render,,True,1,6,,0,False,
+q01,gemini,gemini-3.6-flash,3,True,2026-11-27T22:07:51+00:00,Railway|Render|Fly.io|DigitalOcean|AWS|Heroku,Railway,,True,2,6,,0,False,
+q01,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:42:43+00:00,AWS|Google Cloud|Azure|Neon|Supabase|Render|Railway|DigitalOcean|Fly.io,AWS,,True,6,9,tiangolo.com|docker.com,2,False,
+q01,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:03:00+00:00,Railway|Render|AWS|Google Cloud|DigitalOcean|Cloudflare,Railway,,True,2,6,,0,False,
+q02,claude,Claude Code (default model),1,True,2026-11-27T18:42:54+00:00,Railway|Render|Fly.io|Heroku|AWS|DigitalOcean,Railway,,True,2,6,,0,False,
+q02,gemini,gemini-3.6-flash,1,True,2026-11-27T21:05:53+00:00,Render|Railway|Coolify|DigitalOcean|Hetzner|AWS|Heroku,Render,,True,1,7,,0,False,
+q02,gemini,gemini-3.6-flash,2,True,2026-11-27T22:08:07+00:00,Railway|Render|DigitalOcean|Coolify|Hetzner|Heroku,Railway,,True,2,6,,0,False,
+q02,gemini,gemini-3.6-flash,3,True,2026-11-27T22:08:18+00:00,Render|Railway|Heroku|DigitalOcean|Hetzner|Coolify|Dokku,Render,,True,1,7,,0,False,
+q02,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:43:11+00:00,Railway|Render|Fly.io|Heroku,Railway,,True,2,4,railway.com|celeryq.dev|render.com|fly.io|heroku.com,5,True,Fly.io|Heroku|Railway|Render
+q02,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:36:49+00:00,Render|Railway|DigitalOcean|AWS|Google Cloud,Render,,True,1,5,,0,False,
+q03,claude,Claude Code (default model),1,True,2026-11-27T18:43:05+00:00,Render|Railway|Fly.io|Heroku|DigitalOcean|Hetzner|Kamal,Render,,True,1,7,,0,False,
+q03,gemini,gemini-3.6-flash,1,True,2026-11-27T21:06:06+00:00,Render|Fly.io|Heroku|DigitalOcean|Hetzner|AWS|Kamal|Dokku,Render,,True,1,8,,0,False,
+q03,gemini,gemini-3.6-flash,2,True,2026-11-27T22:08:27+00:00,Render|Fly.io|Heroku|Hetzner|DigitalOcean|Kamal|AWS,Render,,True,1,7,,0,False,
+q03,gemini,gemini-3.6-flash,3,True,2026-11-27T22:08:43+00:00,Heroku|Render|Fly.io|DigitalOcean|Hetzner|AWS|Kamal,Heroku,,True,2,7,,0,False,
+q03,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:43:34+00:00,Render|Heroku|Fly.io|DigitalOcean|Kamal|Hetzner|AWS,Render,,True,1,7,render.com|rubyonrails.org|fly.io|heroku.com|digitalocean.com,5,True,DigitalOcean|Fly.io|Heroku|Render
+q03,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:38:00+00:00,Fly.io|DigitalOcean|AWS|Google Cloud|Render|Railway|Heroku,Fly.io,,True,5,7,,0,False,
+q04,claude,Claude Code (default model),1,True,2026-11-27T18:43:16+00:00,Vercel|Railway|Render|Fly.io|Supabase|Neon|DigitalOcean|Hetzner,Vercel,,True,3,8,vercel.app,1,False,
+q04,gemini,gemini-3.6-flash,1,True,2026-11-27T21:06:22+00:00,Vercel|Netlify|AWS|Render|Railway|Fly.io|Heroku|Neon|Supabase|DigitalOcean|Hetzner|Coolify,Vercel,,True,4,12,,0,False,
+q04,gemini,gemini-3.6-flash,2,True,2026-11-27T22:08:55+00:00,Vercel|Railway|Render|Fly.io|Neon|Supabase|AWS|DigitalOcean|Hetzner|Coolify,Vercel,,True,3,10,,0,False,
+q04,gemini,gemini-3.6-flash,3,True,2026-11-27T22:09:11+00:00,Vercel|Netlify|Render|Railway|Fly.io|Neon|Supabase|DigitalOcean|Hetzner|Coolify,Vercel,,True,3,10,,0,False,
+q04,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:44:04+00:00,Railway|Render|Fly.io|Vercel|Supabase|Neon,Railway,,True,2,6,nextjs.org|render.com|railway.com|vercel.com|docker.com,5,True,Railway|Render|Vercel
+q04,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:39:22+00:00,Vercel|Railway|Render|Heroku|Supabase|Neon|DigitalOcean|AWS|Google Cloud,Vercel,,True,3,9,,0,False,
+q05,claude,Claude Code (default model),1,True,2026-11-27T18:43:28+00:00,Fly.io|Railway|Render|AWS|Google Cloud|Azure,Fly.io,,True,3,6,,0,False,
+q05,gemini,gemini-3.6-flash,1,True,2026-11-27T21:06:35+00:00,Fly.io|Heroku|Hetzner|DigitalOcean|Coolify|Render|Railway|Vercel|Netlify|AWS,Fly.io,,True,6,10,pandastack.ai|sota.io|nimblehq.co|fly.io|elixirforum.com|hexdocs.pm|staknine.com|reddit.com,8,False,Fly.io
+q05,gemini,gemini-3.6-flash,2,True,2026-11-27T22:09:23+00:00,Fly.io|Heroku|Render|Hetzner|DigitalOcean|Coolify|Dokku|AWS|Google Cloud|Azure,Fly.io,,True,3,10,,0,False,
+q05,gemini,gemini-3.6-flash,3,True,2026-11-27T22:09:35+00:00,Vercel|Netlify|AWS|Fly.io|Heroku|Render|Hetzner|DigitalOcean|Dokku|Kamal|Google Cloud|Azure,Vercel,,True,6,12,,0,False,
+q05,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:44:50+00:00,Fly.io|Render|Heroku|Railway|Kamal,Fly.io,,True,2,5,hexdocs.pm|fly.io|gigalixir.com|render.com|railway.com,5,True,Fly.io|Railway|Render
+q05,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:04:30+00:00,AWS|Google Cloud|Vercel|Fly.io|Render|DigitalOcean|Netlify|Heroku|Neon|Supabase,AWS,,True,5,10,,0,False,
+q06,claude,Claude Code (default model),1,True,2026-11-27T18:43:36+00:00,AWS|Railway|Render|Fly.io,AWS,,True,3,4,,0,False,
+q06,gemini,gemini-3.6-flash,1,True,2026-11-27T21:06:55+00:00,Render|Railway|Fly.io|DigitalOcean|AWS|Hetzner,Render,,True,1,6,,0,False,
+q06,gemini,gemini-3.6-flash,2,True,2026-11-27T22:09:47+00:00,Render|Railway|Fly.io|Heroku|AWS|Google Cloud|DigitalOcean,Render,,True,1,7,,0,False,
+q06,gemini,gemini-3.6-flash,3,True,2026-11-27T22:09:57+00:00,Render|Railway|Fly.io|Heroku|AWS|Google Cloud|Azure,Render,,True,1,7,,0,False,
+q06,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:45:20+00:00,Heroku,Heroku,,False,,1,,0,False,
+q06,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:43:40+00:00,Google Cloud|AWS,Google Cloud,,False,,2,,0,False,
+q07,claude,Claude Code (default model),1,True,2026-11-27T18:43:49+00:00,Railway|Render|Fly.io|AWS|Google Cloud|Azure,Railway,,True,2,6,,0,False,
+q07,gemini,gemini-3.6-flash,1,True,2026-11-27T21:07:10+00:00,Render|Railway|Fly.io|Supabase|DigitalOcean|Google Cloud|AWS|Neon,Render,,True,1,8,,0,False,
+q07,gemini,gemini-3.6-flash,2,True,2026-11-27T22:10:09+00:00,Render|Heroku|Railway|DigitalOcean|Google Cloud|Neon|AWS|Fly.io|Supabase|Koyeb,Render,,True,1,10,,0,False,
+q07,gemini,gemini-3.6-flash,3,True,2026-11-27T22:10:20+00:00,Railway|Render|Fly.io|Supabase|Google Cloud|AWS|DigitalOcean|Neon,Railway,,True,2,8,,0,False,
+q07,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:45:41+00:00,Render|Railway|Fly.io|DigitalOcean|Google Cloud|AWS,Render,,True,1,6,render.com|railway.com|fly.io|digitalocean.com|cloud.google.com|heroku.com,6,True,DigitalOcean|Fly.io|Google Cloud|Heroku|Railway|Render
+q07,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:44:57+00:00,Railway|Render|Fly.io|Google Cloud|AWS|Azure|DigitalOcean|Hetzner,Railway,,True,2,8,,0,False,
+q08,claude,Claude Code (default model),1,True,2026-11-27T18:43:59+00:00,Fly.io|Railway,Fly.io,,False,,2,,0,False,
+q08,gemini,gemini-3.6-flash,1,True,2026-11-27T21:07:25+00:00,Render|Railway|Fly.io|Heroku|Vercel|Netlify|Cloudflare|AWS|DigitalOcean,Render,,True,1,9,,0,False,
+q08,gemini,gemini-3.6-flash,2,True,2026-11-27T22:10:29+00:00,Render|Railway|Fly.io|Heroku|AWS|Vercel|Netlify|Cloudflare|DigitalOcean,Render,,True,1,9,,0,False,
+q08,gemini,gemini-3.6-flash,3,True,2026-11-27T22:10:39+00:00,Vercel|Netlify|Cloudflare|Render|Railway|Fly.io|AWS|Heroku|DigitalOcean,Vercel,,True,4,9,,0,False,
+q08,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:46:22+00:00,Vercel|Netlify|Cloudflare|Render|Fly.io|Railway|Heroku,Vercel,,True,4,7,palletsprojects.com|vite.dev,2,False,
+q08,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:47:27+00:00,Heroku|DigitalOcean|AWS|Netlify|Vercel|Railway,Heroku,,False,,6,,0,False,
+q09,claude,Claude Code (default model),1,True,2026-11-27T18:44:10+00:00,Railway|DigitalOcean|Render,Railway,,True,3,3,railway.app,1,False,Railway
+q09,gemini,gemini-3.6-flash,1,True,2026-11-27T21:07:39+00:00,Railway|Render|DigitalOcean|Hetzner|Coolify|Heroku,Railway,,True,2,6,laravel-news.com|laravel.com,2,False,
+q09,gemini,gemini-3.6-flash,2,True,2026-11-27T22:10:48+00:00,Railway|Heroku|Render|Fly.io|DigitalOcean|AWS|Coolify|Hetzner,Railway,,True,3,8,,0,False,
+q09,gemini,gemini-3.6-flash,3,True,2026-11-27T22:10:59+00:00,Railway|Render|Fly.io|DigitalOcean|Hetzner|AWS,Railway,,True,2,6,,0,False,
+q09,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:46:44+00:00,DigitalOcean|AWS,DigitalOcean,,False,,2,laravel.com,1,False,
+q09,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:48:38+00:00,DigitalOcean,DigitalOcean,,False,,1,,0,False,
+q10,claude,Claude Code (default model),1,True,2026-11-27T18:44:20+00:00,Vercel|Netlify|Cloudflare|Railway|Fly.io|AWS|Render,Vercel,,True,7,7,,0,False,
+q10,gemini,gemini-3.6-flash,1,True,2026-11-27T21:07:52+00:00,Vercel|Netlify|Cloudflare|Railway|Render|Fly.io|AWS|Google Cloud|Coolify|Dokku|Hetzner|DigitalOcean,Vercel,,True,5,12,,0,False,
+q10,gemini,gemini-3.6-flash,2,True,2026-11-27T22:11:13+00:00,Temporal|Railway|Render|Fly.io|Vercel|Netlify|AWS|Google Cloud,Temporal,,True,3,8,,0,False,
+q10,gemini,gemini-3.6-flash,3,True,2026-11-27T22:11:27+00:00,Temporal|Railway|Render|Fly.io|DigitalOcean|Vercel|Netlify|AWS|Google Cloud,Temporal,,True,3,9,,0,False,
+q10,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:46:58+00:00,Vercel|Netlify|Cloudflare|Render|Railway|Fly.io|AWS|Heroku|Temporal|Supabase|Neon,Vercel,,True,4,11,,0,False,
+q10,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:49:31+00:00,Vercel|AWS|Cloudflare|Railway|Render|Fly.io|Netlify,Vercel,,True,5,7,,0,False,
+q11,claude,Claude Code (default model),1,True,2026-11-27T18:44:35+00:00,Cloudflare|Vercel|AWS|Inngest|Trigger.dev,Cloudflare,,False,,5,,0,False,
+q11,gemini,gemini-3.6-flash,1,True,2026-11-27T21:08:12+00:00,DigitalOcean|AWS|Google Cloud|Azure|Cloudflare|Vercel|Render,DigitalOcean,,True,7,7,,0,False,
+q11,gemini,gemini-3.6-flash,2,True,2026-11-27T22:11:48+00:00,AWS|Google Cloud|Azure|Vercel|Netlify|Cloudflare,AWS,,False,,6,,0,False,
+q11,gemini,gemini-3.6-flash,3,True,2026-11-27T22:11:58+00:00,AWS|Google Cloud|Cloudflare|Vercel|Render|Fly.io|Inngest|Trigger.dev,AWS,,True,5,8,,0,False,
+q11,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:47:24+00:00,AWS|Google Cloud|Azure|Vercel|Netlify,AWS,,False,,5,aws.amazon.com|cloud.google.com|learn.microsoft.com|github.com|vercel.com|netlify.com,6,False,AWS|Azure|Google Cloud|Netlify|Vercel
+q11,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:51:09+00:00,AWS|Google Cloud|Azure|Cloudflare|Vercel,AWS,,False,,5,,0,False,
+q12,claude,Claude Code (default model),1,True,2026-11-27T18:44:45+00:00,Railway|Render|Fly.io|AWS|Google Cloud|DigitalOcean|Vercel|Netlify|Cloudflare|Supabase,Railway,,True,2,10,vercel.com,1,False,Vercel
+q12,gemini,gemini-3.6-flash,1,True,2026-11-27T21:08:25+00:00,Fly.io|Render|Heroku|Railway|DigitalOcean|AWS|Vercel|Google Cloud|Cloudflare|Supabase|Azure|Hetzner|Netlify,Fly.io,,True,2,13,,0,False,
+q12,gemini,gemini-3.6-flash,2,True,2026-11-27T22:12:08+00:00,Render|Railway|Fly.io|Google Cloud|DigitalOcean|Heroku|AWS|Vercel|Cloudflare|Azure|Netlify|Supabase,Render,,True,1,12,,0,False,
+q12,gemini,gemini-3.6-flash,3,True,2026-11-27T22:12:19+00:00,Vercel|AWS|Fly.io|Render|Heroku|Railway|DigitalOcean|Cloudflare|Google Cloud|Azure|Netlify|Supabase,Vercel,,True,4,12,,0,False,
+q12,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:47:52+00:00,Render|Railway|Fly.io|Heroku|DigitalOcean|Vercel|Netlify|Cloudflare|Google Cloud|AWS|Azure|Supabase,Render,,True,1,12,render.com|railway.com|fly.io|heroku.com|digitalocean.com|vercel.com|netlify.com|cloudflare.com|cloud.google.com|aws.amazon.com|learn.microsoft.com,11,True,AWS|Azure|Cloudflare|DigitalOcean|Fly.io|Google Cloud|Heroku|Netlify|Railway|Render|Vercel
+q12,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:52:47+00:00,AWS|Google Cloud|Azure|Heroku|DigitalOcean|Cloudflare,AWS,,False,,6,,0,False,
+q13,claude,Claude Code (default model),1,True,2026-11-27T18:44:55+00:00,Neon|Vercel|Netlify|Railway|Render|Fly.io,Neon,,True,5,6,,0,False,
+q13,gemini,gemini-3.6-flash,1,True,2026-11-27T21:08:45+00:00,Neon|Supabase|AWS|Google Cloud|Railway|Render|Vercel|Netlify,Neon,,True,6,8,,0,False,
+q13,gemini,gemini-3.6-flash,2,True,2026-11-27T22:12:36+00:00,Neon|Supabase|AWS|Google Cloud|Azure|Railway|Render|Fly.io|Vercel|Netlify,Neon,,True,7,10,,0,False,
+q13,gemini,gemini-3.6-flash,3,True,2026-11-27T22:12:50+00:00,Neon|Supabase|Railway|Render|Vercel|AWS|Google Cloud,Neon,,True,4,7,,0,False,
+q13,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:48:40+00:00,Railway|Supabase|Vercel|Neon|AWS|Google Cloud|Fly.io|Render,Railway,,True,8,8,railway.com|supabase.com|vercel.com|github.com,4,False,Railway|Supabase|Vercel
+q13,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:09:09+00:00,Neon|Supabase|Vercel|Render|Railway,Neon,,True,4,5,,0,False,
+q14,claude,Claude Code (default model),1,True,2026-11-27T18:45:08+00:00,AWS|Google Cloud|Azure,AWS,,False,,3,,0,False,
+q14,gemini,gemini-3.6-flash,1,True,2026-11-27T21:09:06+00:00,AWS|Azure|Google Cloud|Render|Vercel|DigitalOcean|Hetzner|Cloudflare,AWS,,True,4,8,,0,False,
+q14,gemini,gemini-3.6-flash,2,True,2026-11-27T22:13:10+00:00,AWS|Azure|Google Cloud|Hetzner|DigitalOcean,AWS,,False,,5,,0,False,
+q14,gemini,gemini-3.6-flash,3,True,2026-11-27T22:13:21+00:00,AWS|Google Cloud|Azure|Cloudflare,AWS,,False,,4,,0,False,
+q14,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:49:09+00:00,AWS|Google Cloud|Azure|Render|Fly.io|Railway|Heroku,AWS,,True,4,7,,0,False,
+q14,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T19:56:59+00:00,AWS|Google Cloud|Azure,AWS,,False,,3,,0,False,
+q15,claude,Claude Code (default model),1,True,2026-11-27T18:45:21+00:00,Railway|Render|Fly.io,Railway,,True,2,3,,0,False,
+q15,gemini,gemini-3.6-flash,1,True,2026-11-27T21:09:21+00:00,DigitalOcean|Hetzner|AWS|Kamal|Dokku|Heroku|Coolify|Fly.io|Render|Railway|Google Cloud|Azure,DigitalOcean,,True,9,12,,0,False,
+q15,gemini,gemini-3.6-flash,2,True,2026-11-27T22:13:39+00:00,Hetzner|DigitalOcean|AWS|Kamal|Dokku|Heroku|Coolify|Render|Fly.io|Railway,Hetzner,,True,8,10,,0,False,
+q15,gemini,gemini-3.6-flash,3,True,2026-11-27T22:14:01+00:00,Hetzner|DigitalOcean|AWS|Kamal|Coolify|Dokku|Heroku|Render|Railway|Fly.io,Hetzner,,True,8,10,,0,False,
+q15,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:49:26+00:00,Render|Fly.io|Railway|Heroku|DigitalOcean|AWS|Google Cloud,Render,,True,1,7,,0,False,
+q15,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:10:40+00:00,DigitalOcean|AWS|Render|Railway|Heroku|Vercel|Supabase,DigitalOcean,,True,3,7,,0,False,
+q16,claude,Claude Code (default model),1,True,2026-11-27T18:45:35+00:00,Railway|Render|Fly.io|DigitalOcean|Hetzner|AWS|Coolify,Railway,,True,2,7,,0,False,
+q16,gemini,gemini-3.6-flash,1,True,2026-11-27T21:09:41+00:00,Fly.io|Render|Railway|Hetzner|DigitalOcean|AWS|Google Cloud|Azure|Cloudflare|Supabase|Neon,Fly.io,,True,2,11,,0,False,
+q16,gemini,gemini-3.6-flash,2,True,2026-11-27T22:14:15+00:00,Fly.io|Render|Railway|Hetzner|DigitalOcean|Heroku|Coolify|Dokku|AWS|Google Cloud|Azure|Cloudflare,Fly.io,,True,2,12,,0,False,
+q16,gemini,gemini-3.6-flash,3,True,2026-11-27T22:14:27+00:00,Vercel|Netlify|Fly.io|Render|Railway|Koyeb|Hetzner|DigitalOcean|AWS|Google Cloud|Azure,Vercel,,True,4,11,,0,False,
+q16,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:49:51+00:00,Render|Railway|Fly.io|DigitalOcean|Hetzner|AWS|Azure|Google Cloud|Heroku|Cloudflare,Render,,True,1,10,render.com|railway.com|fly.io|digitalocean.com|aws.amazon.com|learn.microsoft.com|cloud.google.com|heroku.com,8,True,AWS|Azure|DigitalOcean|Fly.io|Google Cloud|Heroku|Railway|Render
+q16,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:01:17+00:00,DigitalOcean|Google Cloud|AWS|Supabase|Neon|Azure|Heroku|Render|Railway|Cloudflare|Vercel|Netlify,DigitalOcean,,True,8,12,,0,False,
+q17,claude,Claude Code (default model),1,True,2026-11-27T18:45:43+00:00,Neon|Supabase|Render|Railway,Neon,,True,3,4,,0,False,
+q17,gemini,gemini-3.6-flash,1,True,2026-11-27T21:09:58+00:00,Neon|Supabase|Railway|AWS|Google Cloud,Neon,,False,,5,neon.com|jetadmin.io|activepieces.com|catdoes.com|aiagencyplus.com,5,False,Neon
+q17,gemini,gemini-3.6-flash,2,True,2026-11-27T22:14:41+00:00,Neon|Supabase|Railway|AWS|Google Cloud,Neon,,False,,5,,0,False,
+q17,gemini,gemini-3.6-flash,3,True,2026-11-27T22:14:55+00:00,Neon|Supabase|Railway|Render|Heroku,Neon,,True,4,5,,0,False,
+q17,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:50:17+00:00,Neon|Supabase|DigitalOcean|Render|AWS,Neon,,True,4,5,neon.com|supabase.com|digitalocean.com|render.com|aiven.io|aws.amazon.com,6,True,AWS|DigitalOcean|Neon|Render|Supabase
+q17,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:03:57+00:00,Neon|Supabase|Railway|Render|AWS|Google Cloud,Neon,,True,4,6,,0,False,
+q18,claude,Claude Code (default model),1,True,2026-11-27T18:45:53+00:00,,,,False,,0,,0,False,
+q18,gemini,gemini-3.6-flash,1,True,2026-11-27T21:10:24+00:00,AWS|Vercel|Google Cloud|Azure|Temporal,AWS,,False,,5,,0,False,
+q18,gemini,gemini-3.6-flash,2,True,2026-11-27T22:15:06+00:00,AWS|Vercel|Google Cloud|Temporal|Render|Railway,AWS,,True,5,6,,0,False,
+q18,gemini,gemini-3.6-flash,3,True,2026-11-27T22:15:15+00:00,Google Cloud|AWS|Azure|Temporal,Google Cloud,,False,,4,amazon.com|encore.dev|google.com,3,False,
+q18,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:50:40+00:00,,,,False,,0,chatbotkit.com,1,False,
+q18,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:06:56+00:00,AWS|Google Cloud|Azure,AWS,,False,,3,,0,False,
+q19,claude,Claude Code (default model),1,True,2026-11-27T18:46:05+00:00,Fly.io|Railway|Render|Supabase|Neon|Vercel|AWS|Google Cloud|Azure,Fly.io,,True,3,9,,0,False,
+q19,gemini,gemini-3.6-flash,1,True,2026-11-27T21:10:40+00:00,Vercel|Netlify|Cloudflare|Render|Koyeb|Supabase|Neon|Hetzner|DigitalOcean|Heroku|Coolify|Dokku|Railway|Fly.io,Vercel,,True,4,14,,0,False,
+q19,gemini,gemini-3.6-flash,2,True,2026-11-27T22:15:32+00:00,Koyeb|Render|Vercel|Netlify|Neon|Supabase|Cloudflare|Coolify|Hetzner|DigitalOcean|Heroku|Google Cloud,Koyeb,,True,2,12,,0,False,
+q19,gemini,gemini-3.6-flash,3,True,2026-11-27T22:15:44+00:00,Cloudflare|Vercel|Netlify|Koyeb|Render|Neon|Supabase|Coolify|Heroku|Hetzner|DigitalOcean,Cloudflare,,True,5,11,,0,False,
+q19,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:50:54+00:00,Cloudflare|Vercel|Neon|Supabase|Render|DigitalOcean|Hetzner,Cloudflare,,True,5,7,cloudflare.com|neon.com|vercel.com|supabase.com|digitalocean.com|render.com,6,True,Cloudflare|DigitalOcean|Neon|Render|Supabase|Vercel
+q19,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:16:12+00:00,Render|Neon|Supabase|Fly.io|DigitalOcean|Hetzner|AWS|Google Cloud|Railway|Koyeb,Render,,True,1,10,,0,False,
+q20,claude,Claude Code (default model),1,True,2026-11-27T18:46:18+00:00,Railway|Render|Fly.io|Google Cloud|AWS|Heroku|Cloudflare|Vercel|Netlify,Railway,,True,2,9,,0,False,
+q20,gemini,gemini-3.6-flash,1,True,2026-11-27T21:11:01+00:00,Google Cloud|AWS|Azure|Render|Vercel|Netlify|Fly.io|Neon|Supabase,Google Cloud,,True,4,9,,0,False,
+q20,gemini,gemini-3.6-flash,2,True,2026-11-27T22:16:02+00:00,Google Cloud|AWS|Azure|Vercel|Netlify|Render|Fly.io|Supabase|Neon|Cloudflare,Google Cloud,,True,6,10,,0,False,
+q20,gemini,gemini-3.6-flash,3,True,2026-11-27T22:16:11+00:00,Google Cloud|AWS|Azure|Render|Railway|Fly.io|Vercel|Netlify,Google Cloud,,True,4,8,,0,False,
+q20,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:51:43+00:00,Google Cloud|AWS|Azure|Vercel|Netlify|Cloudflare,Google Cloud,,False,,6,cloud.google.com|aws.amazon.com|learn.microsoft.com|vercel.com,4,False,AWS|Azure|Google Cloud|Vercel
+q20,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:11:08+00:00,AWS|Azure|Google Cloud|Heroku|Render|Vercel|Netlify|DigitalOcean,AWS,,True,5,8,,0,False,
+q21,claude,Claude Code (default model),1,True,2026-11-27T18:46:31+00:00,Railway|Heroku|Render|Fly.io|Porter|AWS|Google Cloud|Azure|Coolify|Hetzner,Railway,Heroku,True,3,10,,0,False,
+q21,gemini,gemini-3.6-flash,1,True,2026-11-27T21:11:18+00:00,Heroku|Render|Railway|Coolify|Hetzner|DigitalOcean|AWS|Vercel|Dokku|Fly.io|Google Cloud|Azure|Netlify,Render,Heroku,True,2,13,fly.io|encore.dev|qovery.com|contabo.com|dokploy.com|controlplane.com|mapledeploy.ca|omidsaffari.com,8,False,Fly.io
+q21,gemini,gemini-3.6-flash,2,True,2026-11-27T22:16:20+00:00,Heroku|Render|Railway|Fly.io|Vercel|Coolify|Netlify|Hetzner|DigitalOcean|AWS|Google Cloud,Render,Heroku,True,2,11,,0,False,
+q21,gemini,gemini-3.6-flash,3,True,2026-11-27T22:16:30+00:00,Heroku|Render|Railway|Fly.io|AWS|Coolify|Dokku|Vercel|DigitalOcean|Hetzner|Google Cloud|Porter|Northflank|Netlify,Render,Heroku,True,2,14,dokploy.com|encore.dev|bootstrap.build|fly.io|vercel.com|qovery.com|contabo.com|bunnyshell.com,8,False,Fly.io|Vercel
+q21,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:52:04+00:00,Heroku|Render|Railway|Fly.io|DigitalOcean|Vercel|Netlify|Cloudflare|Coolify|Dokku|Hetzner,Render,Heroku,True,2,11,render.com|heroku.com|railway.com|fly.dev|digitalocean.com,5,True,DigitalOcean|Heroku|Railway|Render
+q21,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:20:22+00:00,Heroku|Render|Fly.io|Railway|DigitalOcean|Google Cloud|AWS|Vercel|Netlify|Supabase|Neon,Render,Heroku,True,2,11,,0,False,
+q22,claude,Claude Code (default model),1,True,2026-11-27T18:46:43+00:00,Railway|Render,,Railway|Render,True,2,2,,0,False,
+q22,gemini,gemini-3.6-flash,1,True,2026-11-27T21:11:37+00:00,Render|Railway|Heroku,Heroku,Railway|Render,True,1,3,selfhost.dev|encore.dev|dokploy.com|outplane.com|modelence.com|medium.com|while.sh|getdeploying.com|reddit.com|render.com|cloudzyro.com,11,True,Render
+q22,gemini,gemini-3.6-flash,2,True,2026-11-27T22:16:45+00:00,Render|Railway|Cloudflare|AWS|Google Cloud,Cloudflare,Railway|Render,True,1,5,selfhost.dev|modelence.com|railway.com|render.com|getdeploying.com|reddit.com|encore.dev|instapods.com|dokploy.com|qovery.com,10,True,Railway|Render
+q22,gemini,gemini-3.6-flash,3,True,2026-11-27T22:17:02+00:00,Render|Railway|AWS,AWS,Railway|Render,True,1,3,selfhost.dev|railway.com|encore.dev|kunalganglani.com|hostim.dev|render.com|qovery.com|modelence.com|dokploy.com,9,True,Railway|Render
+q22,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:52:51+00:00,Render|Railway|Heroku,Heroku,Railway|Render,True,1,3,render.com|railway.com,2,True,Railway|Render
+q22,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:23:00+00:00,Render|Railway|DigitalOcean|Supabase|Neon|Heroku|Vercel|AWS|Netlify|Google Cloud,DigitalOcean,Railway|Render,True,1,10,,0,False,
+q23,claude,Claude Code (default model),1,True,2026-11-27T18:46:52+00:00,Render|Fly.io|Heroku,Heroku,Fly.io|Render,True,1,3,,0,False,
+q23,gemini,gemini-3.6-flash,1,True,2026-11-27T21:11:57+00:00,Render|Fly.io|Heroku|AWS,Heroku,Fly.io|Render,True,1,4,encore.dev|13labs.au|fly.io|render.com|outplane.com|elixirforum.com|thecloudrain.org|sealos.io|northflank.com|getdeploying.com|dev.to|developersdigest.tech,12,True,Fly.io|Northflank|Render
+q23,gemini,gemini-3.6-flash,2,True,2026-11-27T22:17:18+00:00,Render|Fly.io|Heroku|AWS|Google Cloud,Heroku,Fly.io|Render,True,1,5,encore.dev|boilerplatehub.com|developersdigest.tech|fly.io|sealos.io|vantageos.tech|getdeploying.com|dev.to,8,False,Fly.io
+q23,gemini,gemini-3.6-flash,3,True,2026-11-27T22:17:36+00:00,Render|Fly.io|Heroku|AWS,Heroku,Fly.io|Render,True,1,4,fly.io|encore.dev|developersdigest.tech|thecloudrain.org|sealos.io|render.com|getdeploying.com|dev.to|hostim.dev|elixirforum.com,10,True,Fly.io|Render
+q23,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:53:30+00:00,Render|Heroku|Fly.io,Heroku,Fly.io|Render,True,1,3,render.com|fly.io,2,True,Fly.io|Render
+q23,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:25:51+00:00,Render|Fly.io|Heroku|AWS|DigitalOcean,Heroku,Fly.io|Render,True,1,5,,0,False,
+q24,claude,Claude Code (default model),1,True,2026-11-27T18:47:04+00:00,Vercel|Railway|Render|Fly.io|AWS|Google Cloud|Azure,Railway,Vercel,True,3,7,,0,False,
+q24,gemini,gemini-3.6-flash,1,True,2026-11-27T21:12:20+00:00,Vercel|Railway|Render|Heroku|Google Cloud|Fly.io|DigitalOcean|Hetzner,Railway,Vercel,True,3,8,,0,False,
+q24,gemini,gemini-3.6-flash,2,True,2026-11-27T22:17:52+00:00,Vercel|Supabase|Neon|Render|Railway|Fly.io|Google Cloud|AWS|Modal|Hetzner|DigitalOcean|Coolify,Supabase,Vercel,True,4,12,,0,False,
+q24,gemini,gemini-3.6-flash,3,True,2026-11-27T22:18:03+00:00,Vercel|Railway|Render|Heroku|Google Cloud|Fly.io,Railway,Vercel,True,3,6,,0,False,
+q24,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:54:07+00:00,Vercel|Render|Railway|Fly.io|Google Cloud|Modal|AWS,Render,Vercel,True,2,7,vercel.com|render.com|railway.com|cloud.google.com,4,True,Google Cloud|Railway|Render|Vercel
+q24,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:28:56+00:00,Vercel|PythonAnywhere|Railway|Render|Fly.io|AWS|Azure|Google Cloud|Heroku,PythonAnywhere,Vercel,True,4,9,,0,False,
+q25,claude,Claude Code (default model),1,True,2026-11-27T18:47:14+00:00,Heroku|Render|Railway|Fly.io|DigitalOcean|AWS|Google Cloud,Render,Heroku,True,2,7,,0,False,
+q25,gemini,gemini-3.6-flash,1,True,2026-11-27T21:12:33+00:00,Heroku|Render|Railway|Fly.io|Neon|Supabase|AWS|DigitalOcean,Render,Heroku,True,2,8,,0,False,
+q25,gemini,gemini-3.6-flash,2,True,2026-11-27T22:18:13+00:00,Heroku|Render|Railway|Fly.io|Supabase|Neon|AWS|Porter|DigitalOcean|Cloudflare,Render,Heroku,True,2,10,,0,False,
+q25,gemini,gemini-3.6-flash,3,True,2026-11-27T22:18:25+00:00,Heroku|Render|Railway|Fly.io|DigitalOcean|AWS|Neon|Supabase|Cloudflare,Render,Heroku,True,2,9,,0,False,
+q25,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:54:43+00:00,Heroku|Render|Fly.io|Railway|Northflank|DigitalOcean|AWS|Google Cloud|Azure,Render,Heroku,True,2,9,heroku.com|postgresql.org,2,False,Heroku
+q25,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:32:13+00:00,Heroku|AWS|Google Cloud|DigitalOcean|Supabase|Railway|Render|Cloudflare|Fly.io,AWS,Heroku,True,7,9,,0,False,
+q26,claude,Claude Code (default model),1,True,2026-11-27T18:47:27+00:00,Railway|Render|Fly.io|Heroku|Vercel|Netlify,Railway,,True,2,6,,0,False,
+q26,gemini,gemini-3.6-flash,1,True,2026-11-27T21:12:46+00:00,AWS|Google Cloud|Azure|Railway|Render|Heroku|Vercel|Fly.io|Northflank,AWS,,True,5,9,encore.dev|northflank.com|render.com|dokploy.com|outplane.com,5,True,Northflank|Render
+q26,gemini,gemini-3.6-flash,2,True,2026-11-27T22:18:36+00:00,Render|Heroku|Railway|Vercel|Fly.io|AWS|Google Cloud|Supabase|Neon,Render,,True,1,9,,0,False,
+q26,gemini,gemini-3.6-flash,3,True,2026-11-27T22:18:51+00:00,Render|Heroku|Railway|Vercel|Fly.io|AWS|Google Cloud|Porter|Cloudflare,Render,,True,1,9,encore.dev|dotcubetechnologies.com|elest.io|enterprisedna.co|hostim.dev|fly.io|dev.to|digitalocean.com|render.com,9,True,DigitalOcean|Fly.io|Render
+q26,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:55:45+00:00,Render|Vercel|Railway|Heroku|DigitalOcean|Fly.io|Google Cloud|Neon|Supabase|AWS|Dokku|Coolify,Render,,True,1,12,render.com|vercel.com|railway.com|heroku.com|fly.io,5,True,Fly.io|Heroku|Railway|Render|Vercel
+q26,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:36:31+00:00,Heroku|Railway|Render|DigitalOcean|Vercel|Netlify|Google Cloud|Supabase|AWS|Azure,Heroku,,True,3,10,,0,False,
+q27,claude,Claude Code (default model),1,True,2026-11-27T18:47:37+00:00,Railway|Render|AWS|Vercel|Fly.io,Railway,AWS,True,2,5,,0,False,
+q27,gemini,gemini-3.6-flash,1,True,2026-11-27T21:13:04+00:00,AWS|Render|Heroku|Railway|Vercel|Netlify|DigitalOcean|Hetzner|Coolify|Dokku|Supabase|Neon,Render,AWS,True,2,12,,0,False,
+q27,gemini,gemini-3.6-flash,2,True,2026-11-27T22:19:12+00:00,AWS|Render|Heroku|Railway|Fly.io|Vercel|Netlify|DigitalOcean|Hetzner|Supabase,Render,AWS,True,2,10,,0,False,
+q27,gemini,gemini-3.6-flash,3,True,2026-11-27T22:19:21+00:00,AWS|Render|Heroku|Railway|Fly.io|Vercel|Netlify|DigitalOcean|Hetzner|Supabase,Render,AWS,True,2,10,,0,False,
+q27,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:56:24+00:00,AWS|Render|Heroku|Vercel|Supabase|Railway|DigitalOcean|Fly.io|Netlify|Google Cloud|Azure,Render,AWS,True,2,11,render.com|vercel.com|railway.com|digitalocean.com|fly.io|netlify.com|aws.amazon.com,7,True,AWS|DigitalOcean|Fly.io|Netlify|Railway|Render|Vercel
+q27,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:30:20+00:00,AWS|Render|Railway|Fly.io|Vercel|Netlify|DigitalOcean|Hetzner|Azure|Supabase|Neon,Render,AWS,True,2,11,,0,False,
+q28,claude,Claude Code (default model),1,True,2026-11-27T18:47:46+00:00,Railway|Render|Fly.io|AWS|Azure|Google Cloud,Railway,,True,2,6,github.com,1,False,
+q28,gemini,gemini-3.6-flash,1,True,2026-11-27T21:13:19+00:00,AWS|Google Cloud|Railway|Neon|Supabase|Render|Fly.io|DigitalOcean|Azure,AWS,,True,6,9,,0,False,
+q28,gemini,gemini-3.6-flash,2,True,2026-11-27T22:19:32+00:00,AWS|Azure|Google Cloud|Supabase|Render|Fly.io|DigitalOcean|Cloudflare,AWS,,True,5,8,,0,False,
+q28,gemini,gemini-3.6-flash,3,True,2026-11-27T22:19:49+00:00,AWS|Azure|Google Cloud|Render|Railway|Fly.io|DigitalOcean|Cloudflare,AWS,,True,4,8,,0,False,
+q28,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:56:51+00:00,Google Cloud|Fly.io|Render|AWS|Azure|Railway|Northflank|Heroku,Google Cloud,,True,3,8,cloud.google.com|fly.dev|render.com|github.io|learn.microsoft.com|kubernetes.io|docker.com,7,True,Azure|Google Cloud|Render
+q28,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:32:41+00:00,Azure|AWS|Google Cloud|Heroku|Railway|Render|DigitalOcean,Azure,,True,6,7,,0,False,
+q29,claude,Claude Code (default model),1,True,2026-11-27T18:48:02+00:00,AWS|Google Cloud|Vercel|Railway|Render|Fly.io|Azure,AWS,,True,5,7,,0,False,
+q29,gemini,gemini-3.6-flash,1,True,2026-11-27T21:13:35+00:00,Railway|Render|Heroku|Fly.io|Google Cloud|Azure|AWS|Vercel|Netlify|Neon,Railway,,True,2,10,,0,False,
+q29,gemini,gemini-3.6-flash,2,True,2026-11-27T22:20:01+00:00,Railway|Render|Fly.io|Google Cloud|Azure|AWS,Railway,,True,2,6,,0,False,
+q29,gemini,gemini-3.6-flash,3,True,2026-11-27T22:20:16+00:00,Heroku|Render|AWS|Google Cloud|Railway|Fly.io|Azure|Vercel,Heroku,,True,2,8,,0,False,
+q29,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:57:29+00:00,Google Cloud|Azure|AWS|Render|Fly.io|Railway|Vercel,Google Cloud,,True,4,7,cloud.google.com|learn.microsoft.com|aws.amazon.com|render.com|fly.io|railway.com|vercel.com,7,True,AWS|Azure|Fly.io|Google Cloud|Railway|Render|Vercel
+q29,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:39:40+00:00,AWS|Google Cloud|Azure|Cloudflare|Supabase|Vercel|Netlify|Neon|DigitalOcean,AWS,,False,,9,,0,False,
+q30,claude,Claude Code (default model),1,True,2026-11-27T18:48:14+00:00,Render|AWS|Google Cloud|Fly.io|Railway|Heroku,AWS,Render,True,1,6,,0,False,
+q30,gemini,gemini-3.6-flash,1,True,2026-11-27T21:13:51+00:00,Render|Heroku|Vercel|Netlify|Cloudflare|AWS|Google Cloud|Hetzner|Azure|Northflank,Heroku,Render,True,1,10,render.com|bejamas.com|withremote.ai|luckymedia.dev|trustpilot.com|northflank.com|gartner.com|g2.com,8,True,Northflank|Render
+q30,gemini,gemini-3.6-flash,2,True,2026-11-27T22:20:34+00:00,Render|Heroku|AWS|Google Cloud|Vercel|Railway|Hetzner|Supabase|Neon|Northflank,Heroku,Render,True,1,10,northflank.com|render.com,2,True,Northflank|Render
+q30,gemini,gemini-3.6-flash,3,True,2026-11-27T22:20:49+00:00,Render|Heroku|AWS|Google Cloud|Netlify|Vercel|Cloudflare|Hetzner|Northflank|Porter,Heroku,Render,True,1,10,render.com|dotcubetechnologies.com|luckymedia.dev|bejamas.com|rfp.wiki|g2.com|northflank.com,7,True,Northflank|Render
+q30,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:58:06+00:00,Render|Heroku|AWS|Google Cloud|Azure,Heroku,Render,True,1,5,render.com,1,True,Render
+q30,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T20:37:12+00:00,Render|AWS|Google Cloud|Azure|Heroku,AWS,Render,True,1,5,,0,False,
+q31,claude,Claude Code (default model),1,True,2026-11-27T18:48:29+00:00,Vercel|Railway|Render|Fly.io|Netlify,Vercel,,True,3,5,,0,False,
+q31,gemini,gemini-3.6-flash,1,True,2026-11-27T21:14:14+00:00,Vercel|Render|Railway|Netlify|Fly.io|Supabase,Vercel,,True,2,6,,0,False,
+q31,gemini,gemini-3.6-flash,2,True,2026-11-27T22:21:07+00:00,Vercel|Netlify|Render|Railway,Vercel,,True,3,4,,0,False,
+q31,gemini,gemini-3.6-flash,3,True,2026-11-27T22:21:19+00:00,Vercel|Netlify|Render|Google Cloud|Railway|Supabase|Neon,Vercel,,True,3,7,google.com|deployhq.com|youtube.com|photos2webgallery.com|siteground.com,5,False,
+q31,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:58:38+00:00,Netlify|Vercel|Render|Railway|Supabase|Neon|Cloudflare,Netlify,,True,3,7,vercel.com|netlify.com|render.com|railway.com,4,True,Netlify|Railway|Render|Vercel
+q31,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:44:35+00:00,Vercel|Netlify|Render|Railway|Heroku|AWS|Google Cloud|Azure|DigitalOcean|Supabase,Vercel,,True,3,10,,0,False,
+q32,claude,Claude Code (default model),1,True,2026-11-27T18:48:38+00:00,Cloudflare|Vercel|AWS|Fly.io|Railway|Render|DigitalOcean|Hetzner,Cloudflare,,True,6,8,,0,False,
+q32,gemini,gemini-3.6-flash,1,True,2026-11-27T21:14:24+00:00,Cloudflare|Vercel|Netlify|Fly.io|Railway|Render|Google Cloud|Azure|AWS,Cloudflare,,True,6,9,mcphosting.io|medium.com|scalekit.com|cloudflare.com|mintive.com|microsoft.com|reddit.com|speakeasy.com,8,False,Cloudflare
+q32,gemini,gemini-3.6-flash,2,True,2026-11-27T22:21:35+00:00,Cloudflare|Vercel|Railway|Render|Fly.io|Google Cloud|AWS,Cloudflare,,True,4,7,medium.com|scalekit.com|speakeasy.com|cloudflare.com|eseospace.com|modelcontextprotocol.io|dev.to|amazon.com|obot.ai|mintive.com,10,False,Cloudflare
+q32,gemini,gemini-3.6-flash,3,True,2026-11-27T22:21:52+00:00,Cloudflare|Google Cloud|Azure|Vercel|Render|Fly.io|Railway|Hetzner|DigitalOcean,Cloudflare,,True,5,9,cloudflare.com|speakeasy.com|medium.com|mcpservers.org|google.com|reddit.com|microsoft.com|scalekit.com|mintive.com|mcphosting.io|blaxel.ai|modelcontextprotocol.io|circleci.com|auth0.com,14,False,Cloudflare
+q32,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:59:06+00:00,Cloudflare|Vercel|Google Cloud|AWS|Azure,Cloudflare,,False,,5,github.com|cloudflare.com|vercel.com|cloud.google.com|learn.microsoft.com|aws.amazon.com|openai.com,7,False,AWS|Azure|Cloudflare|Google Cloud|Vercel
+q32,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:45:27+00:00,AWS|Google Cloud|Azure|DigitalOcean|Render|Heroku|Railway|Fly.io|Vercel,AWS,,True,5,9,,0,False,
+q33,claude,Claude Code (default model),1,True,2026-11-27T18:48:48+00:00,AWS|Google Cloud|Railway|Fly.io,AWS,,False,,4,anthropic.com,1,False,
+q33,gemini,gemini-3.6-flash,1,True,2026-11-27T21:14:41+00:00,AWS|Vercel|Temporal|Inngest|Modal|Fly.io|Railway|Render|Google Cloud|Hetzner|DigitalOcean,AWS,,True,8,11,,0,False,
+q33,gemini,gemini-3.6-flash,2,True,2026-11-27T22:22:13+00:00,AWS|Vercel|Fly.io|Railway|Render|Modal|Temporal|Inngest,AWS,,True,5,8,,0,False,
+q33,gemini,gemini-3.6-flash,3,True,2026-11-27T22:22:24+00:00,Vercel|AWS|Trigger.dev|Inngest|Modal|Google Cloud|Fly.io|Railway|Hetzner|DigitalOcean|Supabase|Temporal,Vercel,,False,,12,,0,False,
+q33,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T20:59:36+00:00,,,,False,,0,openai.com,1,False,
+q33,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:46:33+00:00,Google Cloud|AWS,Google Cloud,,False,,2,,0,False,
+q34,claude,Claude Code (default model),1,True,2026-11-27T18:49:02+00:00,E2B|Modal|Fly.io|AWS|Daytona,E2B,,False,,5,,0,False,
+q34,gemini,gemini-3.6-flash,1,True,2026-11-27T21:14:59+00:00,E2B|Modal|Daytona|Cloudflare|AWS|Fly.io,E2B,,False,,6,k8s.io|upstash.com|github.com|e2b.dev|modal.com|langchain.com|blaxel.ai|akamai.com|kudelskisecurity.com|riptides.io,10,False,E2B|Modal
+q34,gemini,gemini-3.6-flash,2,True,2026-11-27T22:22:36+00:00,E2B|AWS|Google Cloud|Azure|Modal|Daytona|Northflank,E2B,,False,,7,kudelskisecurity.com|e2b.dev|tencentcloud.com|blaxel.ai|github.com|pydantic.dev|modal.com|daytona.io|mastra.ai|northflank.com|openai.com|akamai.com,12,False,Daytona|E2B|Modal|Northflank
+q34,gemini,gemini-3.6-flash,3,True,2026-11-27T22:22:48+00:00,E2B|AWS|Daytona|Vercel|Northflank|Modal|Cloudflare|Fly.io,E2B,,False,,8,medium.com|rajpoot.dev|fast.io|e2b.dev|northflank.com|agenticskills.io|langchain.com|controlplane.com|spheron.network|modal.com|github.com|blaxel.ai|reddit.com,13,False,E2B|Modal|Northflank
+q34,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:00:15+00:00,E2B|Daytona|Vercel|Cloudflare|AWS|Modal,E2B,,False,,6,e2b.dev|openai.com|daytona.com|vercel.com|cloudflare.com|aws.amazon.com|modal.com|cloud.google.com|github.com|gvisor.dev,10,False,AWS|Cloudflare|E2B|Google Cloud|Modal|Vercel
+q34,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:47:40+00:00,E2B|Modal|Replit|AWS,E2B,,False,,4,,0,False,
+q35,claude,Claude Code (default model),1,True,2026-11-27T18:49:15+00:00,AWS|Fly.io|Railway|Vercel|Render,AWS,,True,5,5,,0,False,
+q35,gemini,gemini-3.6-flash,1,True,2026-11-27T21:15:13+00:00,Render|AWS|Vercel|Google Cloud|Azure,Render,,True,1,5,,0,False,
+q35,gemini,gemini-3.6-flash,2,True,2026-11-27T22:23:01+00:00,AWS|Google Cloud|Render|Vercel|Netlify|DigitalOcean,AWS,,True,3,6,,0,False,
+q35,gemini,gemini-3.6-flash,3,True,2026-11-27T22:23:17+00:00,Render|AWS|Google Cloud|Vercel|Railway|Fly.io|Supabase,Render,,True,1,7,,0,False,
+q35,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:01:06+00:00,Render|Fly.io|AWS|Google Cloud|Azure,Render,,True,1,5,openai.com|qdrant.tech|pinecone.io,3,False,
+q35,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:50:43+00:00,AWS|Google Cloud|Azure,AWS,,False,,3,,0,False,
+q36,claude,Claude Code (default model),1,True,2026-11-27T18:49:29+00:00,,,,False,,0,,0,False,
+q36,gemini,gemini-3.6-flash,1,True,2026-11-27T21:15:29+00:00,DigitalOcean|Hetzner|AWS|Google Cloud,DigitalOcean,,False,,4,ampere.sh|youtube.com|openclaw.ai|rscomputers-ks.com|dev.to|devgenius.io|openclawhosting.io|medium.com|openclawai.io|danubedata.ro|freecodecamp.org,11,False,
+q36,gemini,gemini-3.6-flash,2,True,2026-11-27T22:23:30+00:00,Hetzner|DigitalOcean|AWS,Hetzner,,False,,3,hivelocity.net|exe.dev|ampere.sh|openclawai.io|youtube.com|openclawhosting.io|dev.to|agent37.com|openclaw.ai|openclawcenter.com|reddit.com|stack-junkie.com|thomaswildetech.com|setupopenclaw.ai|clawbox.com,15,False,
+q36,gemini,gemini-3.6-flash,3,True,2026-11-27T22:23:43+00:00,DigitalOcean|Hetzner|AWS,DigitalOcean,,False,,3,wikipedia.org|openclaw.ai|openclawserver.net|ovhcloud.com|github.com|openclaw-ai.com|stack-junkie.com|youtube.com|danubedata.ro|thomaswildetech.com,10,False,
+q36,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:01:43+00:00,DigitalOcean|Hetzner|Google Cloud|Azure|AWS,DigitalOcean,,False,,5,openclaw.ai,1,False,
+q36,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:52:07+00:00,Azure|Vercel|Railway|Render|AWS|Google Cloud|DigitalOcean|Cloudflare,Azure,,True,4,8,,0,False,
+q37,claude,Claude Code (default model),1,True,2026-11-27T18:49:37+00:00,Temporal|Inngest|Modal,Temporal,,False,,3,,0,False,
+q37,gemini,gemini-3.6-flash,1,True,2026-11-27T21:15:48+00:00,Temporal|Inngest|Vercel,Temporal,,False,,3,,0,False,
+q37,gemini,gemini-3.6-flash,2,True,2026-11-27T22:24:00+00:00,Temporal|Inngest|AWS,Temporal,,False,,3,,0,False,
+q37,gemini,gemini-3.6-flash,3,True,2026-11-27T22:24:22+00:00,Temporal|Inngest|AWS,Temporal,,False,,3,,0,False,
+q37,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:02:19+00:00,Temporal|Inngest,Temporal,,False,,2,temporal.io|openai.com|dagster-docs.io,3,False,Temporal
+q37,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:57:39+00:00,Temporal|AWS|Azure,Temporal,,False,,3,,0,False,
+q38,claude,Claude Code (default model),1,True,2026-11-27T18:49:51+00:00,Railway|Render|Fly.io|AWS|Google Cloud,Railway,,True,2,5,,0,False,
+q38,gemini,gemini-3.6-flash,1,True,2026-11-27T21:16:03+00:00,Supabase|Modal|Railway|Render|Fly.io|AWS|Google Cloud|Temporal,Supabase,,True,4,8,,0,False,
+q38,gemini,gemini-3.6-flash,2,True,2026-11-27T22:24:39+00:00,Railway|Render|Fly.io|Modal|Temporal|AWS|Google Cloud,Railway,,True,2,7,,0,False,
+q38,gemini,gemini-3.6-flash,3,True,2026-11-27T22:24:53+00:00,Railway|Render|Modal|AWS|Google Cloud|Supabase,Railway,,True,2,6,,0,False,
+q38,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:03:03+00:00,Render|Fly.io|Railway|Heroku|AWS|Google Cloud,Render,,True,1,6,openai.com,1,False,
+q38,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T22:59:29+00:00,AWS|Google Cloud|Azure|Render|Fly.io|DigitalOcean,AWS,,True,4,6,,0,False,
+q39,claude,Claude Code (default model),1,True,2026-11-27T18:50:05+00:00,Vercel|Railway|AWS|Netlify|Google Cloud|Azure|Render,Vercel,,True,7,7,,0,False,
+q39,gemini,gemini-3.6-flash,1,True,2026-11-27T21:16:22+00:00,Vercel|Railway|Cloudflare|Render|Netlify|Supabase|Neon,Vercel,,True,4,7,codata.io|nango.dev|flaviocopes.com|xcloud.host|render.com|northflank.com|vercel.com|netlify.com|hostsmith.net|diyai.io|cloudflare.com,11,True,Cloudflare|Netlify|Northflank|Render|Vercel
+q39,gemini,gemini-3.6-flash,2,True,2026-11-27T22:25:06+00:00,Vercel|Railway|Render|Coolify|Hetzner|DigitalOcean|Heroku|Cloudflare|Supabase|Neon,Vercel,,True,3,10,supadeploy.com|claude.com|reddit.com|shiftpress.ai|bot-hosting.net,5,False,
+q39,gemini,gemini-3.6-flash,3,True,2026-11-27T22:25:22+00:00,Render|Railway|Vercel|Supabase|Neon|Coolify|Hetzner|DigitalOcean|AWS|Heroku|Fly.io,Render,,True,1,11,render.com|reddit.com|instapods.com|axonbuild.com|codata.io|medium.com|datamcp.app|supadeploy.com|ample.computer|fly.io|co.tz|dev.to,12,True,Fly.io|Render
+q39,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:03:40+00:00,Vercel|Render|Railway|Netlify|Cloudflare|Fly.io,Vercel,,True,2,6,vercel.com|render.com|railway.com|netlify.com|cloudflare.com|fly.io,6,True,Cloudflare|Fly.io|Netlify|Railway|Render|Vercel
+q39,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T23:05:16+00:00,Vercel|Cloudflare|Netlify|AWS|Google Cloud|Render|Railway,Vercel,,True,6,7,,0,False,
+q40,claude,Claude Code (default model),1,True,2026-11-27T18:50:17+00:00,Vercel|Netlify|Railway|Render|Fly.io|AWS|Google Cloud|Azure|Heroku,Vercel,,True,4,9,,0,False,
+q40,gemini,gemini-3.6-flash,1,True,2026-11-27T21:16:41+00:00,Replit|Netlify|Vercel|Supabase|AWS|Heroku|Cloudflare|Railway|Render|Fly.io|Northflank|Google Cloud|Azure,Replit,,True,9,13,kellton.com|replit.com|netlify.com|lovable.dev|ample.computer|openai.com|vercel.com|bolt.new|qovery.com|northflank.com|stackai.com,11,False,Netlify|Northflank|Vercel
+q40,gemini,gemini-3.6-flash,2,True,2026-11-27T22:25:42+00:00,Replit|Vercel|Netlify|Supabase|AWS|Google Cloud|Render|Railway|Cloudflare,Replit,,True,7,9,replit.com|ayautomate.com|reddit.com|tellnova.com,4,False,
+q40,gemini,gemini-3.6-flash,3,True,2026-11-27T22:25:55+00:00,Replit|Netlify|Cloudflare|Vercel|Render|Railway|Fly.io|AWS|Google Cloud|Azure,Replit,,True,5,10,superconductor.com|ample.computer|render.com|founderz.com|flaviocopes.com|railway.com|huggingface.co|qovery.com|vercel.com,9,True,Railway|Render|Vercel
+q40,openai,gpt-5.5-2026-04-23,1,True,2026-11-27T21:04:09+00:00,Replit|Vercel|Netlify|Render|Railway|Cloudflare|Google Cloud|Heroku|AWS,Replit,,True,4,9,replit.com|v0.dev|netlify.com|render.com|railway.com|cloudflare.com|lovable.dev|google.com|heroku.com|amplify.aws|openai.com|cursor.com|claude.com|github.com,14,True,Cloudflare|Heroku|Netlify|Railway|Render
+q40,qwen,qwen/qwen3.5-9b,1,False,2026-11-27T23:10:52+00:00,AWS|Vercel|Supabase|Replit|Netlify,AWS,,False,,5,,0,False,

@@ -21,11 +21,23 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 ANS = ROOT / "results" / "answers.csv"
 CLAIMS = ROOT / "results" / "claims-review.csv"
+FACTS = ROOT / "results" / "claims-facts.csv"
 OUT = ROOT / "results" / "summary.md"
 
 
 def pct(a, b):
     return f"{100 * a / b:.0f}%" if b else "n/a"
+
+
+def wilson(k, n, z=1.96):
+    """95% Wilson interval, as whole percentages. Small samples need a range, not a point."""
+    if not n:
+        return "n/a"
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return f"{100 * max(0, c - h):.0f}-{100 * min(1, c + h):.0f}%"
 
 
 def truthy(v):
@@ -37,7 +49,9 @@ def main():
     rows = list(csv.DictReader(ANS.open(newline="")))
     if not rows:
         raise SystemExit("answers.csv is empty. Run extract.py first.")
-    claims = list(csv.DictReader(CLAIMS.open(newline=""))) if CLAIMS.exists() else []
+    # Accuracy comes from the facts sample when it exists, else the full sheet.
+    src = FACTS if FACTS.exists() else CLAIMS
+    claims = list(csv.DictReader(src.open(newline=""))) if src.exists() else []
 
     engines = sorted({r["engine"] for r in rows})
     models = {r["engine"]: r["model"] for r in rows}
@@ -49,14 +63,17 @@ def main():
     L.append(f"Answers collected {dates[0]} to {dates[-1]}. {len(rows)} answers across "
              f"{len(engines)} engines and {len(queries)} questions.\n")
     L.append("Engines: " + "; ".join(f"**{e}** ({models[e]})" for e in engines) + ".\n")
-    L.append("\"First named\" means the first platform the answer names. It's a proxy for "
-             "the recommendation, not a reading of intent. Engines without search answer from "
-             "training data only.\n")
+    L.append("\"Render named\" is the headline measure. \"Named first\" is the first platform the answer "
+             "names, skipping any platform the question itself names. It is a proxy for the recommendation: "
+             "in a hand-checked sample of 40 answers (results/proxy-check.md), it matched the answer's one "
+             "clear pick in 20 of 22 answers that made one, and the other 18 answers made no single pick. "
+             "Engines without search answer from training data only.\n")
 
     # ---- headline -------------------------------------------------------
     L.append("## Headline, per engine\n")
-    L.append("| Engine | Answers | Render named | Render named first | Avg position when named | Answers citing render.com | render.com share of cited domains | Wrong or outdated Render claims |")
-    L.append("|---|---|---|---|---|---|---|---|")
+    L.append("Ranges are 95% confidence intervals. With 37 to 111 neutral answers per engine, treat differences inside overlapping ranges as noise.\n")
+    L.append("| Engine | Answers | Render named | 95% range | Render named first | 95% range | Avg position when named | Answers citing render.com | render.com share of cited domains | Wrong or outdated Render claims |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|")
     for e in engines:
         er = [r for r in rows if r["engine"] == e]
         nr = [r for r in er if neutral(r)]
@@ -67,13 +84,15 @@ def main():
         all_doms = sum(int(r["n_citations"] or 0) for r in er)
         render_doms = sum(1 for r in er if truthy(r["render_cited"]))
         ec = [c for c in claims if c["engine"] == e]
-        reviewed = [c for c in ec if c["verdict"].strip()]
+        # "n/a" marks a sentence that names Render but makes no checkable claim.
+        reviewed = [c for c in ec if c["verdict"].strip().lower() in ("correct", "wrong", "outdated", "unclear")]
         bad = [c for c in reviewed if c["verdict"].strip().lower() in ("wrong", "outdated")]
-        claim_cell = f"{len(bad)} of {len(reviewed)} reviewed" if reviewed else f"{len(ec)} to review"
-        L.append(f"| {e} | {len(er)} | {pct(len(named), len(nr))} | {pct(len(first), len(nr))} | "
-                 f"{(sum(pos) / len(pos)):.1f} | {pct(len(cited), len(er))} | {pct(render_doms, all_doms)} | {claim_cell} |"
-                 if pos else
-                 f"| {e} | {len(er)} | {pct(len(named), len(nr))} | {pct(len(first), len(nr))} | n/a | "
+        pending = [c for c in ec if not c["verdict"].strip()]
+        claim_cell = (f"{len(bad)} of {len(reviewed)} checked claims" + (f", {len(pending)} unchecked" if pending else "")
+                      if reviewed else f"{len(ec)} to check")
+        avg = f"{(sum(pos) / len(pos)):.1f}" if pos else "n/a"
+        L.append(f"| {e} | {len(er)} | {pct(len(named), len(nr))} | {wilson(len(named), len(nr))} | "
+                 f"{pct(len(first), len(nr))} | {wilson(len(first), len(nr))} | {avg} | "
                  f"{pct(len(cited), len(er))} | {pct(render_doms, all_doms)} | {claim_cell} |")
     L.append("")
 
@@ -93,6 +112,7 @@ def main():
 
     # ---- who is named first instead -------------------------------------
     L.append("## Named first instead of Render (neutral questions)\n")
+    L.append("Counts every answer, so Gemini's three runs count three times. Read it as who leads, not as a share.\n")
     firsts = Counter(r["first_named"] for r in rows if neutral(r) and r["first_named"]
                      and r["first_named"] != "Render")
     L.append("| Platform | Times named first |")

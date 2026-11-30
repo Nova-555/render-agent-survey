@@ -1,7 +1,7 @@
 {
   "_note": "API keys come from environment variables only. Never put a key in this file.",
   "runs_per_query": 3,
-  "timeout_seconds": 180,
+  "timeout_seconds": 600,
   "pause_seconds": 1.0,
   "engines": {
     "openai": {

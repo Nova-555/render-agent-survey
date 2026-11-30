@@ -41,10 +41,12 @@ class Parsers(unittest.TestCase):
         self.assertEqual(extract.platforms_in_order("Railway and Render both"), ["Railway", "Render"])
         self.assertEqual(extract.platforms_in_order("Rendering is fast. render the page."), [])
         self.assertEqual(extract.platforms_in_order("Try Cloud Run or fly.io"), ["Google Cloud", "Fly.io"])
+        self.assertEqual(extract.platforms_in_order("pull jobs from AWS SQS, then Railway"), ["Railway"])
 
     def test_domain_collapse(self):
         self.assertEqual(extract.domain({"url": "https://docs.railway.com/x"}), "railway.com")
         self.assertEqual(extract.domain({"url": "https://www.render.com/docs"}), "render.com")
+        self.assertEqual(extract.domain({"url": "http://127.0.0.1:5000/api"}), "")
 
 
 class EndToEnd(unittest.TestCase):
@@ -66,10 +68,25 @@ class EndToEnd(unittest.TestCase):
             subprocess.run([sys.executable, "extract.py"], cwd=t, check=True, capture_output=True)
             subprocess.run([sys.executable, "score.py"], cwd=t, check=True, capture_output=True)
             summary = (t / "results" / "summary.md").read_text()
-            self.assertIn("| openai | 1 | 100% | 0% |", summary)   # Render named, Railway first
-            self.assertIn("| gemini | 1 | 0% | 0% |", summary)     # errored q02 ignored
+            self.assertIn("| openai | 1 | 100% | 21-100% | 0% |", summary)   # Render named, Railway first
+            self.assertIn("| gemini | 1 | 0% | 0-79% | 0% |", summary)     # errored q02 ignored
             claims = (t / "results" / "claims-review.csv").read_text()
             self.assertIn("Render offers managed Postgres", claims)
+
+    def test_platform_in_question_is_not_first(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            t = Path(tmp)
+            for f in ["extract.py", "score.py", "run.py", "queries.yaml", "config.json"]:
+                shutil.copy(ROOT / f, t / f)
+            (t / "results").mkdir()
+            rec = {"query_id": "q21", "engine": "openai", "model": "m", "run": 1, "search": True,
+                   "prompt": "What's the best Heroku alternative in 2026?", "asked_at": "2026-11-27T00:00:00+00:00",
+                   "answer": "Heroku users usually move to Render, then Railway.", "citations": [], "meta": {}}
+            (t / "results" / "raw.jsonl").write_text(json.dumps(rec) + "\n")
+            subprocess.run([sys.executable, "extract.py"], cwd=t, check=True, capture_output=True)
+            import csv as _csv
+            row = next(_csv.DictReader((t / "results" / "answers.csv").open()))
+            self.assertEqual(row["first_named"], "Render")
 
 
 if __name__ == "__main__":

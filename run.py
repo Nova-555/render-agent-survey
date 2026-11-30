@@ -151,7 +151,8 @@ def parse_claude_code(stdout):
         if u not in seen:
             seen.add(u)
             cites.append({"url": u, "title": ""})
-    return text, cites, {"num_turns": data.get("num_turns"), "cost_usd": data.get("total_cost_usd")}
+    return text, cites, {"num_turns": data.get("num_turns"), "cost_usd": data.get("total_cost_usd"),
+                         "models": sorted((data.get("modelUsage") or {}).keys())}
 
 
 ASK = {
